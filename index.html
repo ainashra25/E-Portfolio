@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nur Aina Sahira - Network Security Analyst Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" title="Toggle Dark Mode">🌙</button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🔒</span>
+                <span class="logo-text">E-Portfolio</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - MAIN PAGE -->
+    <section id="home" class="hero">
+
+    <div class="hex-bg"></div>
+    
+    <div class="hero-content">
+<div class="hero-right">
+
+    <div class="profile-image">
+        <img src="assets/profile.jpeg"
+             alt="Nur Aina Sahira"
+             class="profile-photo">
+    </div>
+            <div class="hero-animation">
+            <h1 class="hero-title">
+    Nur Aina Sahira Binti M.Surianto @ Khairul
+</h1>
+                    <p class="hero-role">Network Security Analyst</p>
+                    <p class="hero-university">Universiti Sultan Zainal Abidin (UniSZA)</p>
+<div class="social-buttons">
+
+    <a href="assets/Nur_Aina_Sahira_Resume.pdf"
+       download
+       class="social-btn resume-btn">
+    
+       <img src="assets/icon-pdf.svg" alt="icon-pdf">
+       Download Resume
+
+    </a>
+
+    <a href="https://www.linkedin.com/in/aina-sahira-0a49a43b4"
+       target="_blank"
+       class="social-btn linkedin-btn">
+
+       <img src="assets/icon-linkedin.svg" alt="LinkedIn">
+       LinkedIn
+
+    </a>
+
+    <a href="https://github.com/ainashra25"
+       target="_blank"
+       class="social-btn github-btn">
+
+       <img src="assets/icon-github.svg" alt="GitHub">
+       GitHub
+
+    </a>
+
+</div>
+                </div>
+                <div class="cta-section">
+                    <p class="cta-text">Click any section below to explore</p>
+                    <div class="quick-links">
+                        <button class="quick-link-btn" data-modal="career">Career</button>
+                        <button class="quick-link-btn" data-modal="skills">Skills</button>
+                        <button class="quick-link-btn" data-modal="plan">Plan</button>
+                        <button class="quick-link-btn" data-modal="evidence">Evidence</button>
+                        <button class="quick-link-btn" data-modal="reflection">Reflection</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+        </div>
+    </section>
+
+    <!-- Career Modal -->
+    <div id="career-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <h2>Career Understanding</h2>
+                <p class="modal-subtitle">Network Security Analyst Role & Relevance</p>
+            </div>
+
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="career-1">Job Responsibilities</button>
+                <button class="modal-tab-btn" data-tab="career-2">Required Skills</button>
+                <button class="modal-tab-btn" data-tab="career-3">Industry Relevance</button>
+            </div>
+
+            <div class="modal-body">
+                <div id="career-1" class="modal-tab-content active">
+                    <h3>Job Responsibilities</h3>
+                    <ul class="modal-list">
+                        <li>Monitor network traffic and security events in real-time</li>
+                        <li>Identify and respond to security threats and vulnerabilities</li>
+                        <li>Implement firewall rules and network security protocols</li>
+                        <li>Conduct security audits and vulnerability assessments</li>
+                        <li>Develop and maintain security policies and procedures</li>
+                        <li>Collaborate with IT teams on infrastructure improvements</li>
+                    </ul>
+                </div>
+
+                <div id="career-2" class="modal-tab-content">
+                    <h3>Required Skills</h3>
+                    <ul class="modal-list">
+                        <li><strong>Technical:</strong> Networking protocols, Firewalls, VPN, IDS/IPS</li>
+                        <li><strong>Security Tools:</strong> Wireshark, Snort, Splunk, SIEM platforms</li>
+                        <li><strong>Systems:</strong> Linux, Windows Server administration</li>
+                        <li><strong>Scripting:</strong> Python, Bash, PowerShell</li>
+                        <li><strong>Certifications:</strong> Security+, CEH, CCNA</li>
+                        <li><strong>Soft Skills:</strong> Problem-solving, Communication, Teamwork</li>
+                    </ul>
+                </div>
+
+                <div id="career-3" class="modal-tab-content">
+                    <h3>Relevance to Modern Cybersecurity</h3>
+                    <p class="modal-text">In 2026, <strong>Network Security Analysts</strong> are critical to cybersecurity:</p>
+                    <ul class="modal-list">
+                        <li>Rising cyber threats demand 24/7 network monitoring</li>
+                        <li>Organizations need proactive threat detection and response</li>
+                        <li>Cloud networking requires specialized security knowledge</li>
+                        <li>Compliance regulations (ISO 27001, GDPR) necessitate security expertise</li>
+                        <li>Average salary in Malaysia: <strong>RM 4,000 - RM 8,000/month</strong></li>
+                        <li>High demand in banking, government, and tech sectors</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skills Modal -->
+    <div id="skills-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <h2>Skills Assessment</h2>
+                <p class="modal-subtitle">Current Skills vs Industry Requirements</p>
+            </div>
+
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="skills-1">Current Skills</button>
+                <button class="modal-tab-btn" data-tab="skills-2">Industry Requirements</button>
+                <button class="modal-tab-btn" data-tab="skills-3">Gap Analysis</button>
+            </div>
+
+            <div class="modal-body">
+                <div id="skills-1" class="modal-tab-content active">
+                    <h3>Current Skills</h3>
+                    <div class="skill-item-modal">
+                        <div class="skill-header">
+                            <span>Networking Fundamentals</span>
+                            <span class="skill-badge">Intermediate</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item-modal">
+                        <div class="skill-header">
+                            <span>Linux Administration</span>
+                            <span class="skill-badge">Intermediate</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 65%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item-modal">
+                        <div class="skill-header">
+                            <span>Python Programming</span>
+                            <span class="skill-badge">Beginner-Intermediate</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item-modal">
+                        <div class="skill-header">
+                            <span>Soft Skills</span>
+                            <span class="skill-badge">Strong</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="skills-2" class="modal-tab-content">
+                    <h3>Industry Requirements</h3>
+                    <div class="skill-item-modal">
+                        <div class="skill-header">
+                            <span>Advanced Networking</span>
+                            <span class="skill-badge">Expert</span>
+                        </div>
+                        <div class="progress-bar industry">
+                            <div class="progress-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item-modal">
+                        <div class="skill-header">
+                            <span>Security Tools & Platforms</span>
+                            <span class="skill-badge">Expert</span>
+                        </div>
+                        <div class="progress-bar industry">
+                            <div class="progress-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item-modal">
+                        <div class="skill-header">
+                            <span>Incident Response & Threat Analysis</span>
+                            <span class="skill-badge">Expert</span>
+                        </div>
+                        <div class="progress-bar industry">
+                            <div class="progress-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item-modal">
+                        <div class="skill-header">
+                            <span>Certifications</span>
+                            <span class="skill-badge">Expert</span>
+                        </div>
+                        <div class="progress-bar industry">
+                            <div class="progress-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="skills-3" class="modal-tab-content">
+                    <h3>Skills Gap Analysis</h3>
+                    <p class="modal-text">To bridge the gap, I will focus on:</p>
+                    <div class="gap-items-modal">
+                        <div class="gap-item-modal">
+                            <strong>Advanced Security Tools</strong>
+                            <p>Hands-on labs with Wireshark, Snort, Splunk</p>
+                        </div>
+                        <div class="gap-item-modal">
+                            <strong>Threat Analysis & Response</strong>
+                            <p>Security+ and CEH certifications</p>
+                        </div>
+                        <div class="gap-item-modal">
+                            <strong>Advanced Python</strong>
+                            <p>Security scripts and automation tools</p>
+                        </div>
+                        <div class="gap-item-modal">
+                            <strong>Industry Certifications</strong>
+                            <p>Structured learning paths (CompTIA, EC-Council)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Plan Modal -->
+    <div id="plan-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content modal-large">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <h2>Career Development Plan</h2>
+                <p class="modal-subtitle">Timeline & Strategic Goals (2026-2031)</p>
+            </div>
+
+            <div class="modal-body">
+                <div class="timeline-vertical">
+                    <div class="timeline-step">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content-box">
+                            <h3>NOW - 2026</h3>
+                            <p><strong>Foundation Building</strong></p>
+                            <ul class="modal-list">
+                                <li>→ Complete Bachelor of Computer Science (Network Security)</li>
+                                <li>→ Obtain CompTIA Security+ certification</li>
+                                <li>→ Master Wireshark for packet analysis</li>
+                                <li>→ Build portfolio projects</li>
+                                <li>→ Learn Python for security automation</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content-box">
+                            <h3>YEAR 1 - 2027</h3>
+                            <p><strong>Entry-Level Position</strong></p>
+                            <ul class="modal-list">
+                                <li>→ Secure Junior Network Security Analyst role</li>
+                                <li>→ Hands-on experience with firewalls & IDS/IPS</li>
+                                <li>→ Learn SIEM platform (Splunk/ELK Stack)</li>
+                                <li>→ Participate in incident response activities</li>
+                                <li>→ Start CEH preparation</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content-box">
+                            <h3>YEAR 2 - 2028</h3>
+                            <p><strong>Specialized Skills</strong></p>
+                            <ul class="modal-list">
+                                <li>→ Obtain Certified Ethical Hacker (CEH)</li>
+                                <li>→ Advanced threat hunting & forensic analysis</li>
+                                <li>→ Cloud security fundamentals (AWS/Azure)</li>
+                                <li>→ Lead small security projects</li>
+                                <li>→ Potential promotion to mid-level analyst</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content-box">
+                            <h3>YEAR 5 - 2031</h3>
+                            <p><strong>Senior Specialist / Manager</strong></p>
+                            <ul class="modal-list">
+                                <li>→ Senior Network Security Analyst or Team Lead</li>
+                                <li>→ Lead security monitoring and incident response operations</li>
+                                <li>→ Expertise in enterprise security architecture</li>
+                                <li>→ Mentoring junior analysts</li>
+                                <li>→ Consider CISSP certification path</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="plan-cards">
+                    <div class="plan-card">
+                        <h4>Certifications</h4>
+                        <div class="cert-list">
+                            <div class="cert-item">CCNA: Switching, Routing and Wireless Essentials (2025)</div>
+                            <div class="cert-item">Industrial Training Certificate (2022)</div>
+                        </div>
+                    </div>
+
+                    <div class="plan-card">
+                        <h4>Tools to Master</h4>
+                        <div class="tools-list">
+                            <span class="tool-tag">Wireshark</span>
+                            <span class="tool-tag">Snort/Suricata</span>
+                            <span class="tool-tag">Splunk</span>
+                            <span class="tool-tag">Palo Alto</span>
+                            <span class="tool-tag">Linux</span>
+                            <span class="tool-tag">Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Evidence Modal -->
+    <div id="evidence-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content modal-large">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <h2>Evidence of Learning</h2>
+                <p class="modal-subtitle">Projects, Certifications & Industrial Training</p>
+            </div>
+
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="evidence-2">Project</button>
+                <button class="modal-tab-btn" data-tab="evidence-3">Certifications</button>
+                <button class="modal-tab-btn" data-tab="evidence-4">Industrial Training</button>
+            </div>
+
+            <div class="modal-body">
+
+                <div id="evidence-2" class="modal-tab-content active">
+                
+                   <h3>Final Year Project</h3>
+
+<div class="evidence-item">
+
+    <div class="evidence-header-item">
+
+        <strong>
+            Trust-Based DSR Against Blackhole Attack
+        </strong>
+
+        <span class="status-badge progress">
+            In Progress
+        </span>
+
+    </div>
+
+    <img src="assets/fyp-aina.jpeg"
+         alt="Trust Based DSR Project"
+         class="fyp-image">
+
+    <p>
+        Developed a Trust-Based Dynamic Source Routing (DSR)
+        protocol to detect and mitigate Blackhole attacks in
+        Mobile Ad Hoc Networks (MANETs) using NS-2 simulation.
+    </p>
+
+    <p class="small-text">
+        Tools: NS-2, TCL, AWK, Linux Ubuntu | 2025-2026
+    </p>
+
+    <ul class="modal-list small">
+        <li>Implemented trust evaluation mechanism for route selection</li>
+        <li>Simulated multiple Blackhole attack nodes</li>
+        <li>Analyzed Packet Delivery Ratio (PDR), Throughput and Packet Loss</li>
+        <li>Achieved 92.89% Packet Delivery Ratio during testing</li>
+        <li>Improved network reliability under malicious node conditions</li>
+    </ul>
+
+</div>
+                    <h3>  </h3>
+                    <h3>Portfolio Projects</h3>
+                    <div class="evidence-list">
+                        <div class="evidence-item">
+                            <div class="evidence-header-item">
+                                <strong>Network Vulnerability Assessment Lab</strong>
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                            <p>UniSZA Capstone Project</p>
+                            <p class="small-text">Tools: Nessus, Qualys, Wireshark | 2025</p>
+                        </div>
+                        <div class="evidence-item">
+                            <div class="evidence-header-item">
+                                <strong>Firewall Rule Configuration & Testing</strong>
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                            <p>University Lab Assignment</p>
+                            <p class="small-text">Tools: Cisco ASA, pfSense, GNS3 | 2026</p>
+                        </div>
+                        <div class="evidence-item">
+                            <div class="evidence-header-item">
+                                <strong>Python Security Monitoring Tool</strong>
+                                <span class="status-badge progress">In Progress</span>
+                            </div>
+                            <p>Personal Portfolio Project</p>
+                            <p class="small-text">Tools: Python, Scapy, Pandas | 2026</p>
+                        </div>
+                        <div class="evidence-item">
+                            <div class="evidence-header-item">
+                                <strong>SIEM Implementation & Log Analysis</strong>
+                                <span class="status-badge progress">In Progress</span>
+                            </div>
+                            <p>TryHackMe Advanced Labs</p>
+                            <p class="small-text">Tools: Splunk, ELK Stack | 2026</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="evidence-4" class="modal-tab-content">
+
+    <h3>Industrial Training Experience</h3>
+
+    <p>
+        During my industrial training at Pejabat Tanah Kuala Nerus,
+        I gained practical exposure to office administration,
+        teamwork, hardware maintenance and workplace operations.
+    </p>
+
+    <div class="intern-gallery">
+
+        <div class="intern-card">
+            <img src="assets/intern1.jpeg" alt="Internship Ceremony">
+
+            <h4>Industrial Training Completion Ceremony</h4>
+
+            <p>
+                Participated in the closing ceremony and appreciation
+                session with staff members after completing industrial training.
+            </p>
+        </div>
+
+        <div class="intern-card">
+            <img src="assets/intern2.jpeg" alt="Hardware Maintenance">
+
+            <h4>Computer Hardware Maintenance</h4>
+
+            <p>
+                Assisted in basic hardware troubleshooting and maintenance
+                of office computer systems.
+            </p>
+        </div>
+
+        <div class="intern-card">
+            <img src="assets/intern3.jpeg" alt="System Inspection">
+
+            <h4>Desktop System Inspection</h4>
+
+            <p>
+                Performed desktop system inspection and internal
+                component checking.
+            </p>
+        </div>
+
+        <div class="intern-card">
+            <img src="assets/intern4.jpeg" alt="Team Collaboration">
+
+            <h4>Team Collaboration</h4>
+
+            <p>
+                Worked closely with internship colleagues and office staff,
+                improving communication and teamwork skills.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+                <div id="evidence-3" class="modal-tab-content">
+
+    <h3>Professional Certifications</h3>
+
+    <!-- CCNA -->
+    <div class="certificate-showcase">
+
+        <img src="assets/sijil-ccna.jpg"
+             alt="CCNA Certificate"
+             class="certificate-image">
+
+        <div class="certificate-info">
+            <h4>CCNA: Switching, Routing and Wireless Essentials</h4>
+
+            <p>
+                Successfully completed the Cisco Networking Academy
+                course offered through Universiti Sultan Zainal Abidin (UniSZA).
+            </p>
+
+            <ul class="modal-list">
+                <li>Network Switching Concepts</li>
+                <li>Routing Fundamentals</li>
+                <li>Wireless LAN Configuration</li>
+                <li>Network Security Basics</li>
+                <li>Troubleshooting Enterprise Networks</li>
+            </ul>
+
+            <p><strong>Completion Date:</strong> 22 July 2025</p>
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <!-- PRAKTIKAL -->
+    <div class="certificate-showcase">
+
+        <img src="assets/sijil-pejabat-tanah.jpeg"
+             alt="Industrial Training Certificate"
+             class="certificate-image">
+
+        <div class="certificate-info">
+            <h4>Industrial Training Certificate</h4>
+
+            <p>
+                Successfully completed Industrial Training at
+                Pejabat Tanah Kuala Nerus (Unit Pentadbiran).
+            </p>
+
+            <ul class="modal-list">
+                <li>Administrative Documentation Management</li>
+                <li>Office Information Systems</li>
+                <li>Government Record Handling</li>
+                <li>Professional Workplace Communication</li>
+                <li>Public Sector Work Environment Exposure</li>
+            </ul>
+
+            <p>
+                <strong>Training Period:</strong>
+                15 August 2022 – 30 December 2022
+            </p>
+        </div>
+
+    </div>
+
+</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reflection Modal -->
+    <div id="reflection-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content modal-large">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <h2>Personal Reflection</h2>
+                <p class="modal-subtitle">Dream Company: Cybersecurity Malaysia</p>
+            </div>
+
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="reflection-1">Why CyberSecurity Malaysia?</button>
+                <button class="modal-tab-btn" data-tab="reflection-2">What Value Can I Bring?</button>
+                <button class="modal-tab-btn" data-tab="reflection-3">Why You Should Hire Me?</button>
+                <button class="modal-tab-btn" data-tab="reflection-4">My Personal Strengths & Development Areas
+</button>
+            </div>
+
+            <div class="modal-body">
+                <div id="reflection-1" class="modal-tab-content active">
+                    <h3>Why do I want to work for CyberSecurity Malaysia?</h3>
+                <ul class="modal-list">
+    <li><strong>National Impact:</strong> Contribute directly to strengthening Malaysia's cybersecurity ecosystem.</li>
+    <li><strong>Cyber Defence Leadership:</strong> CyberSecurity Malaysia plays a major role in incident response, digital forensics, and cyber threat management.</li>
+    <li><strong>Continuous Learning:</strong> Exposure to real-world cyber incidents and emerging threats.</li>
+    <li><strong>Professional Development:</strong> Opportunities to work with experienced cybersecurity professionals.</li>
+    <li><strong>Industry Recognition:</strong> One of Malaysia's most respected cybersecurity organizations.</li>
+    <li><strong>Public Service:</strong> Helping protect government agencies, businesses, and citizens from cyber threats.</li>
+</ul>
+                </div>
+
+                <div id="reflection-2" class="modal-tab-content">
+                    <h3>What value can I bring to CyberSecurity Malaysia?</h3>
+                    <ul class="modal-list">
+                        <li><strong>Regional Expertise:</strong> Understanding of Asia-Pacific security challenges and compliance (PDPA)</li>
+                        <li><strong>Strong Technical Foundation:</strong> Deep knowledge in networking, cryptography, and security tools</li>
+                        <li><strong>Proactive Learning:</strong> Commitment to continuous certification and staying current</li>
+                        <li><strong>Problem-Solving:</strong> Proven ability to identify vulnerabilities and implement solutions</li>
+                        <li><strong>Collaboration:</strong> Experience working in teams on complex projects</li>
+                        <li><strong>Security Innovation:</strong> Personal projects in Python security tools and SIEM</li>
+                    </ul>
+                </div>
+
+                <div id="reflection-3" class="modal-tab-content">
+                    <h3>Why should you hire me?</h3>
+                    <ul class="modal-list">
+                        <li><strong>Proven Commitment:</strong> Dedicated pursuit of Network Security degree and industry certifications</li>
+                        <li><strong>Hands-On Experience:</strong> Real projects in vulnerability assessment and SIEM implementation</li>
+                        <li><strong>Future-Ready:</strong> Strategic 5-year plan showing ambition for leadership roles</li>
+                        <li><strong>Cultural Fit:</strong> Passion for continuous learning and ethical security practices</li>
+                        <li><strong>Diversity & Perspective:</strong> Southeast Asian background brings unique insights</li>
+                        <li><strong>Cost-Effective Investment:</strong> Early-career stage with long-term growth potential</li>
+                    </ul>
+                </div>
+
+                <div id="reflection-4" class="modal-tab-content">
+                    <h3>Personal Strengths and Development Areas</h3>
+                    <div class="strengths-weaknesses-modal">
+                        <div class="strength-box">
+                            <h4>Strengths</h4>
+                            <ul class="modal-list small">
+                                <li>Technical Aptitude in network security</li>
+                                <li>Dedicated & self-motivated learner</li>
+                                <li>Strong problem-solving skills</li>
+                                <li>Detail-oriented & meticulous</li>
+                                <li>Collaborative team player</li>
+                                <li>Quick to adapt to new tools</li>
+                            </ul>
+                        </div>
+                        <div class="weakness-box">
+                            <h4>Areas for Development</h4>
+                            <ul class="modal-list small">
+                                <li>Industry experience (transitioning from academic)</li>
+                                <li>Advanced enterprise SIEM & cloud tools</li>
+                                <li>High-stress incident response experience</li>
+                                <li>Enterprise network architecture scope</li>
+                            </ul>
+                            <p class="mitigation-text"><em>Addressing through: certifications, hands-on labs, mentorship</em></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Nur Aina Sahira Binti M.Surianto | Network Security Analyst | UniSZA</p>
+            <p class="footer-tagline">Building secure networks. Advancing cybersecurity. Creating impact.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
